@@ -1,0 +1,6 @@
+{
+  "operation": "record a rubric score",
+  "guard": "required-input",
+  "field": "input_present",
+  "recovery": "request missing input"
+}

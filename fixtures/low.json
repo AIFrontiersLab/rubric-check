@@ -1,0 +1,8 @@
+{
+  "change": "routing-regression",
+  "reviewer": "qa-3",
+  "cases": [
+    {"id": "L1", "input": "Billing should process the refund.", "ratings": {"accuracy": 1, "privacy": 2, "clarity": 2}},
+    {"id": "L2", "input": "Transfer DEMO-12 to sales.", "ratings": {"accuracy": 0, "privacy": 1, "clarity": 2}}
+  ]
+}

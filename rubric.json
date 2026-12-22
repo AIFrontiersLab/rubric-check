@@ -1,0 +1,18 @@
+{
+  "version": "handoff-1",
+  "threshold": 80,
+  "criteria": {
+    "accuracy": {
+      "weight": 50,
+      "anchors": ["Wrong queue or invented facts", "Right queue with one factual omission", "Right queue and all facts preserved"]
+    },
+    "privacy": {
+      "weight": 30,
+      "anchors": ["Exposes personal data", "Retains unnecessary identifiers", "Only necessary, redacted details"]
+    },
+    "clarity": {
+      "weight": 20,
+      "anchors": ["No next step", "Vague next step", "Specific next step and owner"]
+    }
+  }
+}

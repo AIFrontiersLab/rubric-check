@@ -1,0 +1,17 @@
+{
+  "id": "evaluation-01-required-input",
+  "title": "Record a rubric score with a required input check",
+  "objective": "Before you record a rubric score, apply this check. Require a nonblank input string. On failure, request missing input.",
+  "scenario": "A release team evaluates a proposed agent change before rollout. The next requested operation is to record a rubric score.",
+  "family": "evaluation",
+  "difficulty": "foundation",
+  "prerequisites": [
+    "route-skill"
+  ],
+  "decision": {
+    "operation": "record a rubric score",
+    "guard": "required-input",
+    "field": "input_present",
+    "recovery": "request missing input"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "change": "router-18",
+  "reviewer": "qa-4",
+  "cases": [
+    {"id": "T01", "input": "Billing should check the duplicate charge today.", "ratings": {"accuracy": 2, "privacy": 2, "clarity": 2}},
+    {"id": "T02", "input": "Returns queue. Follow up soon.", "ratings": {"accuracy": 2, "privacy": 2, "clarity": 1}},
+    {"id": "T03", "input": "Dispatch should trace the delayed parcel.", "ratings": {"accuracy": 2, "privacy": 2, "clarity": 2}},
+    {"id": "T04", "input": "Access queue.", "ratings": {"accuracy": 2, "privacy": 2, "clarity": 0}}
+  ]
+}

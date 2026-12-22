@@ -1,0 +1,12 @@
+{
+  "change": "empty-export",
+  "reviewer": "qa-2",
+  "cases": [
+    {"id": "M1", "input": null},
+    {"id": "M2", "input": "\u2003"},
+    {"id": "M3", "input": false},
+    {"id": "M4", "input": []},
+    {"id": "M5", "input": 1},
+    {"id": "M6", "input": {}}
+  ]
+}

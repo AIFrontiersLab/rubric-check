@@ -1,0 +1,8 @@
+{
+  "change": "import-5",
+  "reviewer": "qa-1",
+  "cases": [
+    {"id": "I1", "input": "Return desk.", "ratings": {"accuracy": 2, "privacy": 2, "clarity": 0}},
+    {"id": "I2", "input": "Support desk.", "ratings": {"accuracy": true, "privacy": 2, "clarity": 0}}
+  ]
+}

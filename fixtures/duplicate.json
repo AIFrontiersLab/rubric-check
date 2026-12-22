@@ -1,0 +1,8 @@
+{
+  "change": "merge-3",
+  "reviewer": "qa-1",
+  "cases": [
+    {"id": "D1"},
+    {"id": "D1", "input": "Billing should check the invoice.", "ratings": {"accuracy": 2, "privacy": 2, "clarity": 2}}
+  ]
+}
